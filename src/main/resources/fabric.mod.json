@@ -1,0 +1,30 @@
+{
+    "schemaVersion": 1,
+    "id": "loontail_minecraft_network",
+    "version": "${version}",
+    "name": "Loontail Minecraft Network",
+    "description": "Friends, presence and joining your friends' local worlds over the Loontail Minecraft Network.",
+    "authors": [
+        "Loontail"
+    ],
+    "contact": {},
+    "license": "MIT",
+    "environment": "client",
+    "entrypoints": {
+        "main": [
+            "com.loontail.network.fabric.LoontailNetworkMod"
+        ],
+        "client": [
+            "com.loontail.network.fabric.client.LoontailNetworkClient"
+        ]
+    },
+    "mixins": [
+        "loontail_minecraft_network.mixins.json"
+    ],
+    "depends": {
+        "fabricloader": ">=0.16.0",
+        "minecraft": "~1.21.4",
+        "java": ">=21",
+        "fabric-api": "*"
+    }
+}

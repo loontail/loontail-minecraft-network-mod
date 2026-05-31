@@ -1,0 +1,25 @@
+.gradle/
+build/
+out/
+classes/
+run/
+
+# Loom
+.loom-cache/
+*.hprof
+
+# Logs
+*.log
+
+# IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.settings/
+.classpath
+.project
+bin/
+
+.DS_Store
